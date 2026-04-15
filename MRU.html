@@ -11,7 +11,7 @@
     <div>
         <h1 class="title py-2">MOST RECENTLY USED</h1>
         <div class="d-flex justify-content-end me-2 mt-2">
-            <a href="./pagetechniquies.html"><img src="house.svg" alt="house" class="home rounded-circle" height="45px" width="45px"></a>
+            <a href="./pagetechniques.html"><img src="house.svg" alt="house" class="home rounded-circle" height="45px" width="45px"></a>
         </div>
         <form class="d-flex justify-content-center mt-5" id="Form">
             <table lass="mx-2">
@@ -85,7 +85,7 @@
             fsizeinput.setAttribute('style','width: 400px;height: 50px;box-shadow: 1px 1px 10px rgb(65, 248, 65);border: none;transition: 0.3s');
             Rstringinput.setAttribute('style','width: 400px;height: 50px;box-shadow: 1px 1px 10px rgb(65, 248, 65);border: none;transition: 0.3s');
             const parts = Rstring.split(',');
-            const ref = parts.filter(part => !isNaN(part)).map(Number);
+            const ref = parts.filter(part => !isNaN(part)&&part!=='').map(Number);
             var n = ref.length;
             var frm = [];
             var pageMiss = 0;
